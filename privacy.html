@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — GlobeTheory</title>
+  <style>
+    :root { --bg: #0f172a; --card: #1e293b; --text: #f8fafc; --muted: #94a3b8; --accent: #38bdf8; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); margin: 0; padding: 2rem 1rem; line-height: 1.65; }
+    .wrap { max-width: 720px; margin: 0 auto; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    h1 { font-size: 1.85rem; }
+    h2 { font-size: 1.2rem; margin-top: 1.75rem; color: #e2e8f0; }
+    .meta { color: var(--muted); font-size: 0.95rem; }
+    code { background: #1e293b; padding: 0.15rem 0.35rem; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <p><a href="./">&larr; GlobeTheory Home</a></p>
+    <h1>Privacy Policy — GlobeTheory Atlassian Forge Apps</h1>
+    <p class="meta"><strong>Effective Date:</strong> January 1, 2027 &middot; <strong>Vendor:</strong> GlobeTheory (New Zealand) &middot; <strong>Contact:</strong> <a href="mailto:t.taanawhite@gmail.com">t.taanawhite@gmail.com</a></p>
+
+    <h2>1. Zero External Egress ("Runs on Atlassian")</h2>
+    <p>All GlobeTheory apps for Atlassian Cloud (including <strong>Secret and PII Scanner for Confluence</strong> and <strong>JSM Change Freeze Gate</strong>) are built natively on <strong>Atlassian Forge</strong> with <strong>zero external network egress</strong>.</p>
+    <ul>
+      <li><strong>No external servers:</strong> Your data never leaves Atlassian's cloud infrastructure.</li>
+      <li><strong>No third-party sub-processors or analytics:</strong> We do not transmit, sell, share, or send your Atlassian content, metadata, or user information to any external API, database, or tracking service.</li>
+    </ul>
+
+    <h2>2. What Data Our Apps Access &amp; Store</h2>
+    <p>Our apps request only the minimum Atlassian OAuth scopes required to function (preferring read-only scopes wherever possible):</p>
+    <ul>
+      <li><strong>In-tenant processing:</strong> Content scanning and policy checks run strictly inside Atlassian's Forge runtime.</li>
+      <li><strong>Redacted metadata only:</strong> For security/scanning apps, raw secrets and sensitive values are <strong>never</strong> logged or persisted. Only redacted snippets (e.g., <code>AKIA****1234</code>), rule identifiers, and page/location metadata are stored in Atlassian-hosted Forge Key-Value Storage (KVS) within your tenant boundary.</li>
+      <li><strong>No personal data collection:</strong> We do not copy or store user personal data (such as Atlassian Account IDs, names, or email addresses) in any external system.</li>
+    </ul>
+
+    <h2>3. Data Retention &amp; Deletion</h2>
+    <ul>
+      <li>All app configuration and scan metadata remain inside your Atlassian-hosted Forge storage.</li>
+      <li>Uninstalling the app from your Atlassian site removes the app's access and schedules Forge storage cleanup in accordance with Atlassian's platform lifecycle.</li>
+    </ul>
+
+    <h2>4. Security</h2>
+    <p>Because GlobeTheory apps operate exclusively within Atlassian's Forge platform without external egress, they inherit Atlassian's cloud security, encryption at rest and in transit, and tenant isolation controls.</p>
+
+    <h2>5. Contact &amp; Support</h2>
+    <p><strong>Email:</strong> <a href="mailto:t.taanawhite@gmail.com">t.taanawhite@gmail.com</a><br>
+    <strong>Support Hours:</strong> Monday–Friday, 9:00 AM – 5:00 PM NZST/NZDT</p>
+  </div>
+</body>
+</html>
